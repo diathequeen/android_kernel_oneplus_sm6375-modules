@@ -1,5 +1,12 @@
-OnePlus SM6375 Blair modules
-============================
+OnePlus camry SM6375 blair modules
+==================================
 
-These are modules are used to build inline kernel and their modules from source, a.k.a to vendor_dlkm partition.
+Forked to be built inline (AOSP/LineageOS/AOSPA).
 
+## How to use
+Clone to `kernel/oneplus/sm6375-modules`
+```
+git clone https://github.com/diathequeen/android_kernel_oneplus_sm6375-modules -b <branch name> kernel/oneplus/sm6375-modules
+```
+
+Use only with android_device_oneplus_camry and android_device_oneplus_sm6375-common certain branches like lineage-24.0_exp < exp suffix means experimental, may not be stable or buildable yet.
